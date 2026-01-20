@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wash House - Privacy Policy</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-content {
+            padding-top: 140px;
+            padding-bottom: 80px;
+            min-height: 60vh;
+        }
+        .page-content h1 {
+            color: var(--primary);
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+        .page-content h2 {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        .page-content p, .page-content li {
+            color: var(--text);
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 10px;
+        }
+        .page-content ul {
+            list-style-type: disc;
+            padding-inline-start: 20px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="washing-machine">
+            <div class="drum">
+                <span class="bubble-load"></span>
+                <span class="bubble-load"></span>
+                <span class="bubble-load"></span>
+            </div>
+            <div class="door"></div>
+        </div>
+        <div class="loading-text" data-i18n="loading">جاري الغسيل...</div>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="bubbles-container" id="bubbles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/Vector.png" alt="Logo" class="nav-logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><button id="lang-toggle" class="btn-lang">EN</button></li>
+                <li><a href="index.html#download" class="btn-primary" data-i18n="download_app">حمل التطبيق</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="container page-content">
+        <h1 data-i18n="privacy_title">سياسة الخصوصية</h1>
+        <div data-i18n="privacy_content_html">
+            <!-- Content via JS -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="img/Vector.png" alt="Logo" class="nav-logo-img">
+                </a>
+                <p data-i18n="footer_brand">خيارك الأول لغسيل وعناية فائقة بملابسك.</p>
+            </div>
+            <div class="footer-links-col">
+                 <ul class="footer-links">
+                    <li><a href="about.html" data-i18n="link_about">من نحن</a></li>
+                    <li><a href="privacy.html" data-i18n="link_privacy">سياسة الخصوصية</a></li>
+                    <li><a href="terms.html" data-i18n="link_terms">الشروط والأحكام</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4 data-i18n="follow_us">تابعنا</h4>
+                <div class="social-icons">
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="copyright">&copy; 2026 Wash House. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="js/js.js"></script>
+</body>
+</html>
